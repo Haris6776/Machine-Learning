@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+images/
+models/
+*.mat
+*.pth
+*.pt
+*.jpg
